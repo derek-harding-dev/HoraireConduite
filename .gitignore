@@ -1,0 +1,14 @@
+## .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+TestResults/
+*.dll
+*.pdb
+
+## Local
+appsettings.Development.json
+*.mdf
+*.ldf

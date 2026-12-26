@@ -1,0 +1,24 @@
+@{
+    ViewData["Title"] = "Accueil";
+}
+<div class="hero">
+    <h1>🚗 HoraireConduite</h1>
+    <p class="lead">La gestion des rendez-vous de votre école de conduite : élèves, moniteurs et horaires, au même endroit.</p>
+</div>
+<div class="row g-4">
+    <div class="col-md-4"><div class="carte">
+        <h3>🎓 Élèves</h3>
+        <p>Consultez et gérez la liste des élèves inscrits.</p>
+        <a class="btn btn-hc" asp-controller="Eleves" asp-action="Index">Voir les élèves</a>
+    </div></div>
+    <div class="col-md-4"><div class="carte">
+        <h3>🧑‍🏫 Moniteurs</h3>
+        <p>Consultez et gérez l’équipe de moniteurs de conduite.</p>
+        <a class="btn btn-hc" asp-controller="Moniteurs" asp-action="Index">Voir les moniteurs</a>
+    </div></div>
+    <div class="col-md-4"><div class="carte">
+        <h3>📅 Rendez-vous</h3>
+        <p>Réservez les cours, avec protection contre les conflits d’horaire du moniteur.</p>
+        <a class="btn btn-hc" asp-controller="RendezVous" asp-action="Index">Voir les rendez-vous</a>
+    </div></div>
+</div>

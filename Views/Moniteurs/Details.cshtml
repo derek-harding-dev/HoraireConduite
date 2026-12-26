@@ -1,0 +1,48 @@
+@model HoraireConduite.Models.Moniteur
+
+@{
+    ViewData["Title"] = "Détails du moniteur";
+}
+
+<h1>🧑‍🏫 @Model.Nom</h1>
+
+<div class="carte mb-4">
+    <dl class="row mb-0">
+        <dt class="col-sm-2">Nom</dt>
+        <dd class="col-sm-10">@Model.Nom</dd>
+        <dt class="col-sm-2">Courriel</dt>
+        <dd class="col-sm-10">@Model.Courriel</dd>
+        <dt class="col-sm-2">Téléphone</dt>
+        <dd class="col-sm-10">@(Model.Telephone ?? "—")</dd>
+    </dl>
+</div>
+
+<h4>📅 Cours cédulés (@Model.RendezVous.Count)</h4>
+@if (Model.RendezVous.Any())
+{
+    <table class="table">
+        <thead>
+            <tr><th>Date et heure</th><th>Durée</th><th>Élève</th><th></th></tr>
+        </thead>
+        <tbody>
+        @foreach (var rdv in Model.RendezVous)
+        {
+            <tr>
+                <td>@rdv.Debut.ToString("dddd d MMMM yyyy, HH\\:mm", new System.Globalization.CultureInfo("fr-CA"))</td>
+                <td>@rdv.DureeMinutes minutes</td>
+                <td>🎓 @(rdv.Eleve?.Nom ?? "—")</td>
+                <td><a asp-controller="RendezVous" asp-action="Details" asp-route-id="@rdv.Id">Détails</a></td>
+            </tr>
+        }
+        </tbody>
+    </table>
+}
+else
+{
+    <p>Aucun cours cédulé pour ce moniteur pour l’instant.</p>
+}
+
+<div>
+    <a asp-action="Edit" asp-route-id="@Model.Id">Modifier</a> |
+    <a asp-action="Index">Retour à la liste</a>
+</div>

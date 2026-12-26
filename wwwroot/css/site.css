@@ -1,0 +1,17 @@
+html { font-size: 14px; }
+@media (min-width: 768px) { html { font-size: 16px; } }
+body { background: #f4f6fb; color: #1f2a44; font-family: 'Segoe UI', system-ui, sans-serif; }
+.navbar-hc { background: linear-gradient(90deg, #123a7d, #1d6fb8); }
+.navbar-hc .navbar-brand { color: #fff !important; font-weight: 700; letter-spacing: .3px; }
+.navbar-hc .nav-link { color: #dceaff !important; font-weight: 600; }
+.navbar-hc .nav-link:hover { color: #fff !important; }
+.hero { background: linear-gradient(135deg, #123a7d, #1d6fb8); color: #fff; border-radius: 1rem; padding: 2.5rem; margin: 1.5rem 0; box-shadow: 0 10px 30px rgba(18,58,125,.25); }
+.hero h1 { font-weight: 800; }
+.carte { background: #fff; border: none; border-radius: 1rem; box-shadow: 0 6px 20px rgba(31,42,68,.08); padding: 1.5rem; height: 100%; }
+.carte h3 { color: #123a7d; font-weight: 700; }
+.btn-hc { background: #f5a623; border: none; color: #1f2a44; font-weight: 700; }
+.btn-hc:hover { background: #e0951a; color: #1f2a44; }
+.table { background: #fff; border-radius: .75rem; overflow: hidden; box-shadow: 0 6px 20px rgba(31,42,68,.06); }
+.table thead { background: #123a7d; color: #fff; }
+h1, h4 { color: #123a7d; font-weight: 700; }
+.footer-hc { color: #6b7a99; }

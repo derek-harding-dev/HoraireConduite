@@ -1,0 +1,54 @@
+﻿@model IEnumerable<HoraireConduite.Models.RendezVous>
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h1>Rendez-vous</h1>
+
+<p>
+    <a asp-action="Create">Ajouter un rendez-vous</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.Eleve)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Moniteur)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Debut)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.DureeMinutes)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.Eleve.Courriel)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Moniteur.Courriel)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Debut)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.DureeMinutes)
+            </td>
+            <td>
+                <a asp-action="Edit" asp-route-id="@item.Id">Modifier</a> |
+                <a asp-action="Details" asp-route-id="@item.Id">Details</a> |
+                <a asp-action="Delete" asp-route-id="@item.Id">Supprimer</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>
+
